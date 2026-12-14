@@ -81,21 +81,21 @@ void app_main(void)
     wifi_udp_info_t udp_configs[] = {
         {
             .ssid = "SHTechOxbridge",
-            .password = "limad206",
+            .password = "xxx",
             .local_port = UDP_LOCAL_PORT,
             .remote_port = UDP_REMOTE_PORT,
             .remote_ip = IPV4_HOST(192, 168, 50, 37),
         },
         {
             .ssid = "MAgIC_Fish_Project",
-            .password = "123456789",
+            .password = "xxx",
             .local_port = UDP_LOCAL_PORT,
             .remote_port = UDP_REMOTE_PORT,
             .remote_ip = IPV4_HOST(192, 168, 1, 105),
         },
         {
             .ssid = "iPhone",
-            .password = "66668888",
+            .password = "xxx",
             .local_port = UDP_LOCAL_PORT,
             .remote_port = UDP_REMOTE_PORT,
             .remote_ip = IPV4_HOST(172, 20, 10, 1),
